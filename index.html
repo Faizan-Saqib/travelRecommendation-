@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TravelBloom - Explore Your Next Destination</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar (6 Points) -->
+  <nav class="navbar">
+    <div class="logo">
+      <span class="logo-icon">✈️</span>
+      <span class="logo-text">TravelBloom</span>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="#home" onclick="showSection('home')">Home</a></li>
+      <li><a href="#about" onclick="showSection('about')">About Us</a></li>
+      <li><a href="#contact" onclick="showSection('contact')">Contact Us</a></li>
+    </ul>
+
+    <div class="search-container" id="searchBar">
+      <input type="text" id="searchInput" placeholder="Enter a destination or keyword (e.g., beach, temple, Japan)">
+      <button id="searchBtn" onclick="searchRecommendations()">Search</button>
+      <button id="clearBtn" onclick="clearResults()">Clear</button>
+    </div>
+  </nav>
+
+  <!-- Main Content Wrapper -->
+  <main class="main-wrapper">
+
+    <!-- Home Section (4 Points) -->
+    <section id="home" class="page-section active">
+      <div class="hero-content">
+        <div class="social-sidebar">
+          <a href="#" title="Twitter">𝕏</a>
+          <a href="#" title="Facebook">f</a>
+          <a href="#" title="Instagram">📷</a>
+          <a href="#" title="YouTube">▶</a>
+        </div>
+
+        <div class="hero-text">
+          <h1>EXPLORE<br>DREAM<br>DESTINATION</h1>
+          <p>
+            Welcome to TravelBloom, your ultimate travel companion. We encourage exploration of unfamiliar 
+            territories, embracing diverse cultures and landscapes, while pursuing the desired destination 
+            that captivates the heart and ignites a sense of wonder. Search beaches, temples, or countries 
+            above to start your journey!
+          </p>
+          <button class="book-btn" onclick="document.getElementById('searchInput').focus()">BOOK NOW</button>
+        </div>
+      </div>
+
+      <!-- Dynamic Search Results Container (6 Points total: Beaches, Temples, Countries) -->
+      <div id="resultsContainer" class="results-container"></div>
+    </section>
+
+    <!-- About Us Section (2 Points) -->
+    <section id="about" class="page-section">
+      <div class="content-box">
+        <h1>ABOUT US</h1>
+        <p class="about-intro">
+          Welcome to TravelBloom! We are a team of passionate travelers and technologists dedicated to 
+          providing the best travel recommendations to explorers around the globe. Our mission is to 
+          make travel planning effortless by connecting you with breathtaking beaches, historic temples, 
+          and vibrant cities across the world.
+        </p>
+
+        <h2>Our Team</h2>
+        <div class="team-grid">
+          <div class="team-card">
+            <div class="avatar">JD</div>
+            <h3>John Doe</h3>
+            <p>John is responsible for overall company vision and global travel partnerships.</p>
+            <span class="role-badge">CEO</span>
+          </div>
+
+          <div class="team-card">
+            <div class="avatar">CT</div>
+            <h3>Celina Thomas</h3>
+            <p>Celina leads destination research and curates authentic cultural experiences.</p>
+            <span class="role-badge">Team Lead</span>
+          </div>
+
+          <div class="team-card">
+            <div class="avatar">MT</div>
+            <h3>Mike Tysen</h3>
+            <p>Mike oversees platform engineering and seamless search experiences.</p>
+            <span class="role-badge">Delivery Head</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Us Section (1 Point) -->
+    <section id="contact" class="page-section">
+      <div class="content-box contact-layout">
+        <div class="contact-info">
+          <h1>CONTACT US</h1>
+          <p>Get in touch with us for personalized itineraries, booking help, or general inquiries.</p>
+        </div>
+
+        <form id="contactForm" class="contact-form" onsubmit="handleContactSubmit(event)">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Enter your message" required></textarea>
+
+          <button type="submit" class="submit-btn">Submit</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="travel_recommendation.js"></script>
+</body>
+</html>
