@@ -1,0 +1,80 @@
+{
+  "countries": [
+    {
+      "id": 1,
+      "name": "Australia",
+      "cities": [
+        {
+          "name": "Sydney, Australia",
+          "imageUrl": "https://unsplash.com",
+          "description": "A vibrant coastal city famous for the Sydney Opera House, Harbour Bridge, and golden surf beaches."
+        },
+        {
+          "name": "Melbourne, Australia",
+          "imageUrl": "https://unsplash.com",
+          "description": "Known for its artsy laneways, world-class coffee culture, historic architecture, and scenic Yarra River."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Japan",
+      "cities": [
+        {
+          "name": "Tokyo, Japan",
+          "imageUrl": "https://unsplash.com",
+          "description": "A dazzling blend of ultramodern skyscrapers, neon-lit streets, traditional shrines, and incredible cuisine."
+        },
+        {
+          "name": "Kyoto, Japan",
+          "imageUrl": "https://unsplash.com",
+          "description": "Japan's cultural capital renowned for classical Buddhist temples, tranquil gardens, and wooden machiya houses."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Brazil",
+      "cities": [
+        {
+          "name": "Rio de Janeiro, Brazil",
+          "imageUrl": "https://unsplash.com",
+          "description": "Famous for its breathtaking Christ the Redeemer statue, Sugarloaf Mountain, and lively Copacabana shoreline."
+        },
+        {
+          "name": "São Paulo, Brazil",
+          "imageUrl": "https://unsplash.com",
+          "description": "Brazil's bustling financial and cultural powerhouse offering renowned museums, theater, and diverse dining."
+        }
+      ]
+    }
+  ],
+  "temples": [
+    {
+      "id": 1,
+      "name": "Angkor Wat, Cambodia",
+      "imageUrl": "https://unsplash.com",
+      "description": "A UNESCO World Heritage masterpiece and the largest religious monument in the world, surrounded by ancient jungle."
+    },
+    {
+      "id": 2,
+      "name": "Taj Mahal, India",
+      "imageUrl": "https://unsplash.com",
+      "description": "An iconic ivory-white marble monument in Agra celebrated globally for its intricate symmetry and architectural beauty."
+    }
+  ],
+  "beaches": [
+    {
+      "id": 1,
+      "name": "Bora Bora, French Polynesia",
+      "imageUrl": "https://unsplash.com",
+      "description": "An island paradise known for crystal-clear turquoise lagoons, vibrant coral reefs, and overwater bungalows."
+    },
+    {
+      "id": 2,
+      "name": "Copacabana Beach, Brazil",
+      "imageUrl": "https://unsplash.com",
+      "description": "A world-famous crescent beach in Rio de Janeiro featuring golden sands, lively promenades, and ocean views."
+    }
+  ]
+}
