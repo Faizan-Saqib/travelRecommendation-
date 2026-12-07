@@ -10,12 +10,11 @@ function searchRecommendations() {
   const input = document.getElementById('searchInput').value.toLowerCase().trim();
   const resultsContainer = document.getElementById('resultsContainer');
 
-  // Ensure user is on Home view where results render
   showSection('home');
   resultsContainer.innerHTML = '';
 
   if (!input) {
-    resultsContainer.innerHTML = '<div class="result-card"><div class="result-card-body"><p>Please enter a valid search query (e.g., beach, temple, Japan, Australia, Brazil).</p></div></div>';
+    resultsContainer.innerHTML = '<div class="result-card"><div class="result-card-body"><p>Please enter a valid search query (e.g., beach, temple, country, Japan).</p></div></div>';
     return;
   }
 
@@ -37,7 +36,14 @@ function searchRecommendations() {
       else if (input.includes('temple')) {
         matches = data.temples;
       }
-      // Check for countries (Australia, Japan, Brazil)
+      // Check for keyword "country" or "countries" -> shows cities from 2 different countries
+      else if (input.includes('countr')) {
+        matches = [
+          data.countries[0].cities[0], // Sydney, Australia
+          data.countries[1].cities[0]  // Tokyo, Japan
+        ];
+      }
+      // Check for specific country names (Australia, Japan, Brazil)
       else {
         const matchedCountry = data.countries.find(country =>
           country.name.toLowerCase().includes(input) || input.includes(country.name.toLowerCase())
@@ -48,7 +54,7 @@ function searchRecommendations() {
       }
 
       if (matches.length === 0) {
-        resultsContainer.innerHTML = '<div class="result-card"><div class="result-card-body"><p>No destinations found. Try searching for "beach", "temple", "Japan", "Australia", or "Brazil".</p></div></div>';
+        resultsContainer.innerHTML = '<div class="result-card"><div class="result-card-body"><p>No destinations found. Try searching for "beach", "temple", "country", or "Japan".</p></div></div>';
         return;
       }
 
